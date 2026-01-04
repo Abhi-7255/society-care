@@ -1,0 +1,8 @@
+{
+  "name": "Copy of HOA Connect",
+  "description": "A comprehensive management portal for Home Owner Associations, streamlining communication, operations, and governance for admins, owners, and tenants.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
